@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.gaoyifeng</groupId>
+        <artifactId>java-base</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>java-base-trigger</artifactId>
+    <packaging>jar</packaging>
+    <name>java-base-trigger</name>
+    <description>触发器层 - HTTP控制器、定时任务、事件监听</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.gaoyifeng</groupId>
+            <artifactId>java-base-case</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.gaoyifeng</groupId>
+            <artifactId>java-base-domain</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.gaoyifeng</groupId>
+            <artifactId>java-base-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.gaoyifeng</groupId>
+            <artifactId>java-base-types</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+    </dependencies>
+
+</project>

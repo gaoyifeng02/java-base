@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.gaoyifeng</groupId>
+        <artifactId>java-base</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>java-base-starter</artifactId>
+    <packaging>jar</packaging>
+    <name>java-base-starter</name>
+    <description>一站式引入 - 聚合所有 java-base 模块，业务项目只需引入此依赖</description>
+
+    <dependencies>
+        <!-- trigger 传递引入: case → domain → api → types -->
+        <dependency>
+            <groupId>com.gaoyifeng</groupId>
+            <artifactId>java-base-trigger</artifactId>
+        </dependency>
+        <!-- infrastructure 传递引入: domain → api → types -->
+        <dependency>
+            <groupId>com.gaoyifeng</groupId>
+            <artifactId>java-base-infrastructure</artifactId>
+        </dependency>
+    </dependencies>
+
+</project>

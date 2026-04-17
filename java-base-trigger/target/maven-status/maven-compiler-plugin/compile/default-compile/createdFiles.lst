@@ -1,0 +1,3 @@
+com\gaoyifeng\java\base\trigger\config\JavaBaseAutoConfiguration.class
+com\gaoyifeng\java\base\trigger\http\GlobalExceptionHandler.class
+com\gaoyifeng\java\base\trigger\http\DemoController.class
